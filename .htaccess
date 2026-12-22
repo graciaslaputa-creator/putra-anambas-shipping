@@ -1,0 +1,23 @@
+# cPanel / Apache configuration for www.putra-anambas.com.
+RewriteEngine On
+
+# Keep certificate validation and other well-known resources accessible over HTTP.
+RewriteRule ^\.well-known(?:/|$) - [L]
+
+# Use HTTPS and the client's canonical www domain, preserving path and query.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.putra-anambas\.com$ [NC]
+RewriteRule ^ https://www.putra-anambas.com%{REQUEST_URI} [R=301,L,NE]
+
+# Serve existing files and directories normally (including CSS, JS, images, fonts).
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Legacy WordPress URLs, with or without a trailing slash.
+RewriteRule ^about/?$ /about.html [R=301,L]
+RewriteRule ^contact/?$ /contact.html [R=301,L]
+RewriteRule ^gallery/?$ /gallery.html [R=301,L]
+
+# Show the homepage for missing URLs while retaining the HTTP 404 status.
+ErrorDocument 404 /index.html
