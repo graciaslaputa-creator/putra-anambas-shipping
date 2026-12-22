@@ -1,6 +1,7 @@
 (() => {
   "use strict";
   const dictionaries = window.translations;
+  const defaultPageTitle = document.title;
   const languageSelect = document.getElementById("language-select");
   const navigation = document.getElementById("main-nav");
   const menuToggle = document.getElementById("menu-toggle");
@@ -255,7 +256,7 @@
         ],
       );
     const pageTitle = `${translate(`nav_${currentPage}`)} | PT Putra Anambas Shipping`;
-    document.title = pageTitle;
+    document.title = language === "en" ? defaultPageTitle : pageTitle;
     document.querySelectorAll('a[href*=".html"]').forEach(link => {
       const url = new URL(link.getAttribute("href"), location.href);
       url.searchParams.set("lang", language);
