@@ -898,3 +898,391 @@ body[data-page="about"] .clients-list {
     letter-spacing: -1px;
   }
 }
+
+/* =====================================================
+   GALLERY PAGE REFINEMENT
+   PT PUTRA ANAMBAS SHIPPING
+   ===================================================== */
+
+body[data-page="gallery"] #gallery {
+  padding-top: 34px;
+  padding-bottom: 76px;
+}
+
+/* Gallery heading */
+body[data-page="gallery"] .gallery-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+
+body[data-page="gallery"] .gallery-heading .section-title {
+  margin-top: 12px;
+  color: #101d32;
+  font-size: clamp(2.5rem, 5vw, 3.6rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+body[data-page="gallery"] .gallery-heading .eyebrow {
+  font-size: 13px;
+  letter-spacing: .1em;
+}
+
+/* Category filters */
+body[data-page="gallery"] #gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+body[data-page="gallery"] .filter-button {
+  min-height: 48px;
+  padding: 11px 21px;
+  border: 1px solid #dce5ed;
+  border-radius: 7px;
+  background: #fff;
+  color: #17283d;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all .25s ease;
+}
+
+body[data-page="gallery"] .filter-button:hover {
+  border-color: #0875a5;
+  background: #f0f7fb;
+  color: #0875a5;
+  transform: translateY(-2px);
+}
+
+body[data-page="gallery"] .filter-button[aria-pressed="true"] {
+  border-color: #0875a5;
+  background: #0875a5;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(8, 117, 165, .15);
+}
+
+/* Description */
+body[data-page="gallery"] .gallery-note {
+  margin-top: 0;
+  margin-bottom: 26px;
+  padding-top: 18px;
+  border-top: 1px solid #e1e8ef;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Gallery grid */
+body[data-page="gallery"] #gallery-grid {
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Gallery cards */
+body[data-page="gallery"] .gallery-card {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #dce5ed;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(15, 35, 60, .025);
+  transition:
+    transform .3s ease,
+    box-shadow .3s ease,
+    border-color .3s ease;
+}
+
+body[data-page="gallery"] .gallery-card:hover {
+  transform: translateY(-5px);
+  border-color: #bfd5e4;
+  box-shadow: 0 12px 28px rgba(15, 35, 60, .09);
+}
+
+/* Image consistency */
+body[data-page="gallery"] .gallery-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border-radius: 0;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+
+body[data-page="gallery"] .gallery-card:hover .gallery-image {
+  filter: none;
+  transform: scale(1.035);
+}
+
+/* Card caption */
+body[data-page="gallery"] .gallery-caption {
+  min-height: 94px;
+  padding: 17px 19px;
+  border: 0;
+  background: #fff;
+  text-align: left;
+}
+
+body[data-page="gallery"] .gallery-category {
+  margin-bottom: 5px;
+  color: #748398;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .035em;
+}
+
+body[data-page="gallery"] .gallery-title {
+  color: #13243a;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: color .2s ease;
+}
+
+body[data-page="gallery"] .gallery-card:hover .gallery-title {
+  color: #0875a5;
+}
+
+body[data-page="gallery"] .gallery-card svg {
+  flex-shrink: 0;
+  color: #64748b;
+  transition: color .2s ease, transform .2s ease;
+}
+
+body[data-page="gallery"] .gallery-card:hover svg {
+  color: #0875a5;
+  transform: scale(1.12);
+}
+
+body[data-page="gallery"] .gallery-card:focus-visible {
+  outline: 3px solid #0875a5;
+  outline-offset: 4px;
+}
+
+/* =====================================================
+   GALLERY FOOTER REFINEMENT
+   ===================================================== */
+
+body[data-page="gallery"] .site-footer {
+  border-radius: 0;
+  background: #0b1b32;
+  color: #fff;
+}
+
+body[data-page="gallery"] .site-footer .footer-main {
+  display: grid;
+  grid-template-columns: 1.35fr .75fr .9fr 1.3fr;
+  gap: 40px;
+  padding-top: 56px;
+  padding-bottom: 48px;
+}
+
+body[data-page="gallery"] .footer-identity,
+body[data-page="gallery"] .footer-column,
+body[data-page="gallery"] .footer-contact {
+  min-width: 0;
+}
+
+body[data-page="gallery"] .footer-logo {
+  width: min(100%, 300px);
+  height: auto;
+  object-fit: contain;
+}
+
+body[data-page="gallery"] .footer-identity p {
+  max-width: 300px;
+  margin-top: 22px;
+  color: #c4d0df;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+body[data-page="gallery"] .footer-heading {
+  margin-bottom: 22px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+body[data-page="gallery"] .footer-column ul {
+  display: grid;
+  gap: 17px;
+}
+
+body[data-page="gallery"] .footer-column a,
+body[data-page="gallery"] .footer-contact a {
+  color: #d0d9e5;
+  font-size: 15px;
+  line-height: 1.7;
+  transition: color .2s ease;
+}
+
+body[data-page="gallery"] .footer-column a:hover,
+body[data-page="gallery"] .footer-contact a:hover {
+  color: #67c5f3;
+}
+
+body[data-page="gallery"] .footer-office-label {
+  margin-top: 27px;
+  margin-bottom: 8px;
+  color: #fff;
+  font-weight: 650;
+}
+
+body[data-page="gallery"] .footer-contact address {
+  color: #c4d0df;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+body[data-page="gallery"] .footer-bottom {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255,255,255,.14);
+}
+
+body[data-page="gallery"] .footer-bottom p {
+  color: #aebed1;
+  font-size: 14px;
+}
+
+body[data-page="gallery"] .footer-bottom button {
+  color: #d0d9e5;
+  font-size: 14px;
+  transition: color .2s ease;
+}
+
+body[data-page="gallery"] .footer-bottom button:hover {
+  color: #67c5f3;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 1023px) {
+  body[data-page="gallery"] .site-footer .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px;
+  }
+}
+
+@media (max-width: 640px) {
+  body[data-page="gallery"] #gallery {
+    padding-top: 25px;
+    padding-bottom: 48px;
+  }
+
+  body[data-page="gallery"] .gallery-heading .section-title {
+    font-size: clamp(2.2rem, 9vw, 3rem);
+  }
+
+  body[data-page="gallery"] #gallery-filters {
+    gap: 8px;
+  }
+
+  body[data-page="gallery"] .filter-button {
+    min-height: 44px;
+    padding: 9px 15px;
+  }
+
+  body[data-page="gallery"] #gallery-grid {
+    gap: 17px;
+  }
+
+  body[data-page="gallery"] .gallery-caption {
+    min-height: 80px;
+    padding: 14px 16px;
+  }
+
+  body[data-page="gallery"] .gallery-title {
+    font-size: 16px;
+  }
+
+  body[data-page="gallery"] .site-footer .footer-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-top: 40px;
+    padding-bottom: 34px;
+  }
+
+  body[data-page="gallery"] .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 19px;
+    padding-bottom: 19px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-page="gallery"] .gallery-card,
+  body[data-page="gallery"] .gallery-image,
+  body[data-page="gallery"] .gallery-card svg {
+    transition: none;
+  }
+
+  body[data-page="gallery"] .gallery-card:hover {
+    transform: none;
+  }
+}
+
+/* FINAL GALLERY TOUCH */
+
+body[data-page="gallery"] .gallery-heading {
+  margin-bottom: 20px;
+}
+
+body[data-page="gallery"] #gallery-filters {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+body[data-page="gallery"] .gallery-note {
+  width: 100%;
+  padding-top: 17px;
+  margin-bottom: 28px;
+  border-top: 1px solid #e3eaf0;
+}
+
+body[data-page="gallery"] .gallery-card {
+  border-radius: 10px;
+}
+
+body[data-page="gallery"] .gallery-caption {
+  padding: 18px 19px;
+}
+
+body[data-page="gallery"] .gallery-title {
+  letter-spacing: -.015em;
+}
+
+body[data-page="gallery"] .corporate-language button {
+  border-radius: 5px;
+  transition: background .2s ease, color .2s ease;
+}
+
+body[data-page="gallery"] .corporate-language button[aria-pressed="true"] {
+  outline: none;
+  box-shadow: none;
+}
+
+body[data-page="gallery"] .corporate-language button:hover {
+  background: #edf6fb;
+  color: #0875a5;
+}
+
+@media (max-width: 640px) {
+  body[data-page="gallery"] .gallery-note {
+    margin-bottom: 20px;
+  }
+}
